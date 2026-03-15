@@ -1,0 +1,27 @@
+.countrys{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+}
+
+.single{
+    border: 2px solid white;
+    border-radius: 20px;
+    padding: 10px;
+   
+}
+
+.single-visited{
+    background-color: aquamarine;
+}
+
+.visited-flag img{
+    width: 120px;
+    margin: 10px;
+}
+
+@media screen and (max-width:500px){
+    .countrys{
+        grid-template-columns: 1fr;
+    }
+}
